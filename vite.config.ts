@@ -13,6 +13,7 @@ export default defineConfig(({ mode }) => {
   }
 
   return {
+    base: "/3d-portfolio/",
     plugins: [
       tailwindcss(),
       react(),
